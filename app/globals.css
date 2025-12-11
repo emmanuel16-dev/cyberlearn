@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  /* Enhanced color system for better contrast */
+  --background: #ffffff;
+  --foreground: #111827;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  
+  /* Button color system */
+  --btn-primary-bg: #2563eb;
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: #1d4ed8;
+  --btn-outline-text: #2563eb;
+  --btn-outline-border: #2563eb;
+  --btn-outline-hover-bg: #2563eb;
+  --btn-outline-hover-text: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Enhanced button styling for better contrast */
+.btn-primary {
+  background-color: var(--btn-primary-bg) !important;
+  color: var(--btn-primary-text) !important;
+  border-color: var(--btn-primary-bg) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--btn-primary-hover) !important;
+  border-color: var(--btn-primary-hover) !important;
+}
+
+.btn-outline {
+  background-color: transparent !important;
+  color: var(--btn-outline-text) !important;
+  border-color: var(--btn-outline-border) !important;
+}
+
+.btn-outline:hover {
+  background-color: var(--btn-outline-hover-bg) !important;
+  color: var(--btn-outline-hover-text) !important;
+  border-color: var(--btn-outline-hover-bg) !important;
+}
+
+/* Ensure proper text colors */
+.text-primary {
+  color: var(--text-primary) !important;
+}
+
+.text-secondary {
+  color: var(--text-secondary) !important;
+}
+
+.text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* Fix specific component color issues */
+.bg-surface-elevated {
+  background-color: #ffffff !important;
+}
+
+.bg-surface-primary {
+  background-color: #ffffff !important;
+}
+
+.text-foreground {
+  color: var(--text-primary) !important;
+}
+
+.text-text-secondary {
+  color: var(--text-secondary) !important;
+}
